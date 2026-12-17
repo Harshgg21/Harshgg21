@@ -17,7 +17,7 @@
 
 <img align="right" alt="Coding" width="330" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif"/>
 
-- 🎓 B.Tech Computer Science Student at **PW Institute of Innovation (2025–2029)**.
+- 🎓 B.Tech CSE Student at **PW Institute of Innovation (2025–2029)**.
 - 💻 Aspiring Software Developer & Web Developer.
 - 🧠 Currently mastering **Data Structures & Algorithms**.
 - 🌱 Exploring Backend Development, AI & Machine Learning.
