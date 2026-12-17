@@ -50,31 +50,11 @@
 
 <div align="center">
 
-[![Codolio](https://img.shields.io/badge/Codolio-161B22?style=for-the-badge&logoColor=white)](https://codolio.com/profile/Harsh.g)
+
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Hg_2005/)
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/harshgarot1r?tab=activity)
 
 **Click on any platform to explore my coding journey!**
-
-</div>
-
----
-
-## 🧠 DSA & Problem Solving Statistics
-
-<div align="center">
-
-### 🟠 LeetCode
-
-<a href="https://leetcode.com/u/Hg_2005/">
-<img src="https://leetcard.jacoblin.cool/Hg_2005?theme=dark&font=Fira%20Code&ext=heatmap" width="85%" alt="LeetCode Statistics"/>
-</a>
-
-### 🟢 GeeksforGeeks
-
-<a href="https://www.geeksforgeeks.org/profile/harshgarot1r?tab=activity">
-<img src="https://gfg-stats.tashif.codes/harshgarot1r/stats/svg" width="85%" alt="GeeksforGeeks Statistics"/>
-</a>
 
 ### ⚫ Overall Coding Journey
 
@@ -180,9 +160,10 @@
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Harshgg21&theme=tokyo-night&hide_border=true&area=true)](https://github.com/Harshgg21)
+[![Harsh's GitHub Activity Graph](https://gitshine.com/graph?username=Harshgg21&theme=tokyo-night&hide_border=true&area=true)](https://github.com/Harshgg21)
 
 </div>
+
 
 ---
 
